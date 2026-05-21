@@ -1,0 +1,10 @@
+# REW measurement files (large binary/text)
+*.mdat
+*.txt
+
+# Internal tooling
+.atl/
+
+# Python cache
+__pycache__/
+*.pyc
