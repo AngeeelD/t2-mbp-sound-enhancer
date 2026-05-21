@@ -1,8 +1,10 @@
 # T2 16-inch MacBook Pro — EasyEffects Preset
 
+> **💡 Recommended alternative**: For an even better, near-native audio experience, check out the [T2 Apple Audio DSP](https://github.com/lemmyg/t2-apple-audio-dsp) project — it uses PipeWire-native impulse response convolution with separate tweeter/woofer processing for the 16-inch MacBook Pro. If that project doesn't work for your setup, this EasyEffects preset is a solid fallback.
+
 A carefully tuned [EasyEffects](https://github.com/wwmm/easyeffects) output preset for the **MacBook Pro 16-inch (2019, i9 — MacBookPro16,1)** running Linux via [t2linux](https://t2linux.org/).
 
-This preset was developed through **7 rounds of ear-testing** plus **REW measurement analysis** against a macOS M1 Max reference, with the goal of approaching macOS speaker quality on Linux.
+This preset was developed through **7 rounds of ear-testing** plus **REW measurement analysis** against a macOS M1 Max reference. It serves as a fallback option if the native PipeWire DSP approach isn't available or compatible with your system.
 
 ## Quick Start
 
